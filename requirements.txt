@@ -1,0 +1,15 @@
+# File: requirements.txt
+streamlit>=1.30
+pandas>=2.0
+numpy>=1.25
+openpyxl>=3.1
+scikit-learn>=1.4
+joblib>=1.3
+matplotlib>=3.7
+
+# Optional visualization / map enhancement
+plotly>=5.17
+geopandas>=0.14
+
+# For data validation and config handling
+pyyaml>=6.0
